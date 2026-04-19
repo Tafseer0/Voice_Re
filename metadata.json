@@ -1,0 +1,8 @@
+{
+  "name": "SPIRE LAB",
+  "description": "Professional acoustic monitoring and recording laboratory with high-precision Google Workspace integration.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
